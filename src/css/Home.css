@@ -1,0 +1,108 @@
+/* Home Container */
+.home-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+}
+
+.chat-welcome-container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .chat-welcome-container {
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: calc(100% - 40px);
+    height: auto;
+  }
+  
+  .welcome-title {
+    font-size: 18px;
+  }
+  
+  .welcome-subtitle {
+    font-size: 16px;
+  }
+  
+  .tour-text {
+    font-size: 14px;
+  }
+  
+  .configure-text {
+    font-size: 14px;
+  }
+  
+  .chat-robot-logo {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+.welcome-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.robot-section {
+  margin-bottom: 5px;
+}
+
+.chat-robot-logo {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+.welcome-text-section h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.employee-name {
+  color: #4a90e2;
+}
+
+.welcome-title {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.welcome-subtitle {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.tour-text {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.click-here {
+  color: #4a90e2;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.configure-text {
+  color: #4a90e2;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.home-container .message-input-container {
+  flex-shrink: 0;
+  margin-top: auto;
+}
